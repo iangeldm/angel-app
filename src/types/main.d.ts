@@ -8,7 +8,7 @@ export interface IProject {
   date: string
   description: string
   technologies: Technology[]
-  github: `https://github.com/iAngelManuel/${string}`
+  github: `https://github.com/iangeldm/${string}`
   demo: string
   image: string
 }

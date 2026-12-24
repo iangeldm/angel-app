@@ -4,14 +4,14 @@
   "type": "module",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
-  "homepage": "https://angel-delatorre.dev",
+  "homepage": "https://angeldm.dev",
   "description": "My personal portfolio website built with Astro and React.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iAngelManuel/angel-app.git"
+    "url": "git+https://github.com/iangeldm/angel-app.git"
   },
   "bugs": {
-    "url": "https://github.com/iAngelManuel/angel-app/issues"
+    "url": "https://github.com/iangeldm/angel-app/issues"
   },
   "engines": {
     "node": ">=26.13.0",

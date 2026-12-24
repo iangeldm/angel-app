@@ -89,8 +89,8 @@ Email: `iangelmanuel02@gmail.com`
 
 ## Contacto y Redes (Agregar en futuro)
 
-- Blog: https://angel-delatorre.dev
-- GitHub: https://github.com/iAngelManuel
+- Blog: https://angeldm.dev
+- GitHub: https://github.com/iangeldm
 
 ---
 

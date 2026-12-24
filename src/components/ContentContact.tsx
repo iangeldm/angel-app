@@ -17,7 +17,7 @@ export default function ContentContact() {
           <div className="mr-5">
             <img
               src="/img/user.JPG"
-              alt="foto de usuario @iangelmanuel"
+              alt="foto de usuario @iangeldm"
               className="h-12 w-12 rounded-full object-cover"
             />
           </div>
@@ -46,12 +46,12 @@ export default function ContentContact() {
               </a>
               <small className="text-zinc-500">
                 <a
-                  href="https://twitter.com/iangelmanuel"
+                  href="https://twitter.com/iangeldm"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:underline"
                 >
-                  @iangelmanuel
+                  @iangeldm
                 </a>{" "}
                 · sept 13, 2023
               </small>

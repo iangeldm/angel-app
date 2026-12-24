@@ -14,7 +14,7 @@ export const projects: IProject[] = [
       { name: "NextUI" },
       { name: "Tailwindcss" }
     ],
-    github: "https://github.com/iAngelManuel/ibluewave",
+    github: "https://github.com/iangeldm/ibluewave",
     demo: "https://www.ibluewavetechnology.com",
     image: "/img/ibluewave-project.png"
   },
@@ -32,7 +32,7 @@ export const projects: IProject[] = [
       { name: "TypeScript" },
       { name: "Tailwindcss" }
     ],
-    github: "https://github.com/iAngelManuel/fresquilla-app",
+    github: "https://github.com/iangeldm/fresquilla-app",
     demo: "https://fresquilla.vercel.app",
     image: "/img/fresquilla-project.png"
   }
