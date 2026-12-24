@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Unreleased]
 
+### Changed
+
+- Componentes, validación y datos en `src/features/`: `home`, `projects` y `contact`; identidad, SEO y redes en `src/config/site.ts` (`SITE`).
+- `@astrojs/check` instalado: faltaba y el CI fallaba.
+- README con la estructura común de todos los proyectos: logo, insignias, enlaces, qué es, stack, instalación, documentación, apoyo, licencia y autor.
+- CI con las acciones fijadas por SHA; plantillas de issues y de PR.
+- Dependencias a su última versión exacta. TypeScript sigue en 6.0 porque `typescript-eslint` aún no admite la 7.
+
 ## [1.1.0] — 2026-11-09
 
 Actualización a Node.js 26 (LTS), Astro 7 y dependencias exactas. El portafolio mantiene su contenido y diseño.

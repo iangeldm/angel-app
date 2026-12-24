@@ -1,24 +1,27 @@
 ---
-import Header from "../components/Header.astro"
-import Footer from "../components/Footer.astro"
+import Header from "../components/shared/Header.astro"
+import Footer from "../components/shared/Footer.astro"
 import { ClientRouter } from "astro:transitions"
+import { SITE } from "@/config/site"
 import "../styles/global.css"
 import "react-toastify/dist/ReactToastify.css"
 
 interface Props {
-  title: string
+  title?: string
+  description?: string
 }
 
-const { title } = Astro.props
+const { title = SITE.seo.title, description = SITE.seo.description } =
+  Astro.props
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={SITE.seo.lang}>
   <head>
     <meta charset="UTF-8" />
     <meta
       name="description"
-      content="Desarrollador web junior creativo: Crea sitios web y mejora la experiencia del usuario."
+      content={description}
     />
     <meta
       name="viewport"
@@ -43,6 +46,10 @@ const { title } = Astro.props
       rel="stylesheet"
     />
     <ClientRouter />
+    <link
+      rel="canonical"
+      href={new URL(Astro.url.pathname, SITE.seo.url).href}
+    />
     <title>{title}</title>
   </head>
   <body class="h-screen selection:bg-zinc-500">

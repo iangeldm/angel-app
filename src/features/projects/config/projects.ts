@@ -1,4 +1,4 @@
-import type { IProject } from "../types/main.d.ts"
+import type { IProject } from "@/types/main.d.ts"
 
 export const projects: IProject[] = [
   {

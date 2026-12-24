@@ -5,7 +5,7 @@ import {
   emailValidation,
   phoneValidation,
   messageValidation
-} from "../validate/contactValidation"
+} from "../libs/contactValidation"
 
 export default function ContactForm() {
   const {
